@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="editor-panel" aria-label="Resume editor">
+      <div class="brand-row">
+        <div>
+          <p class="eyebrow">Resume Studio</p>
+          <h1>Build your resume</h1>
+        </div>
+        <button class="primary-action" id="downloadBtn" type="button" title="Download resume document">Download Resume</button>
+      </div>
+
+      <form id="resumeForm">
+        <fieldset>
+          <legend>Profile</legend>
+          <div class="field-grid">
+            <label>
+              Full name
+              <input type="text" data-field="name" value="Aarav Sharma" placeholder="Your name">
+            </label>
+            <label>
+              Job title
+              <input type="text" data-field="title" value="Frontend Developer" placeholder="Role or headline">
+            </label>
+          </div>
+          <label>
+            Professional summary
+            <textarea data-field="summary" rows="4" placeholder="Write a short career summary">Creative frontend developer with 3+ years of experience building accessible, responsive web apps with clean interfaces and reliable user flows.</textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Contact</legend>
+          <div class="field-grid">
+            <label>
+              Email
+              <input type="email" data-field="email" value="aarav@example.com" placeholder="you@example.com">
+            </label>
+            <label>
+              Phone
+              <input type="tel" data-field="phone" value="+91 98765 43210" placeholder="+91 00000 00000">
+            </label>
+            <label>
+              Location
+              <input type="text" data-field="location" value="Bengaluru, India" placeholder="City, Country">
+            </label>
+            <label>
+              Portfolio
+              <input type="text" data-field="website" value="aarav.dev" placeholder="website.com">
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Experience</legend>
+          <label>
+            Work experience
+            <textarea data-field="experience" rows="7" placeholder="One role per line">Frontend Developer, PixelCraft Labs, 2023 - Present - Built reusable UI components and improved page speed by 38%.
+Web Developer Intern, BrightByte, 2022 - 2023 - Created landing pages, fixed UI bugs, and supported analytics setup.</textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Education</legend>
+          <label>
+            Education
+            <textarea data-field="education" rows="4" placeholder="Degree, institute, year">B.Tech in Computer Science, PES University, 2022</textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Skills</legend>
+          <label>
+            Skills
+            <input type="text" data-field="skills" value="HTML, CSS, JavaScript, React, Git, Figma" placeholder="HTML, CSS, JavaScript">
+          </label>
+        </fieldset>
+      </form>
+    </section>
+
+    <section class="preview-panel" aria-label="Resume preview">
+      <article class="resume-page" id="resumePreview">
+        <header class="resume-header">
+          <div>
+            <h2 id="previewName">Aarav Sharma</h2>
+            <p id="previewTitle">Frontend Developer</p>
+          </div>
+          <ul class="contact-list">
+            <li id="previewEmail">aarav@example.com</li>
+            <li id="previewPhone">+91 98765 43210</li>
+            <li id="previewLocation">Bengaluru, India</li>
+            <li id="previewWebsite">aarav.dev</li>
+          </ul>
+        </header>
+
+        <section class="resume-section">
+          <h3>Summary</h3>
+          <p id="previewSummary">Creative frontend developer with 3+ years of experience building accessible, responsive web apps with clean interfaces and reliable user flows.</p>
+        </section>
+
+        <section class="resume-section">
+          <h3>Experience</h3>
+          <div id="previewExperience" class="timeline"></div>
+        </section>
+
+        <section class="resume-section">
+          <h3>Education</h3>
+          <div id="previewEducation" class="timeline"></div>
+        </section>
+
+        <section class="resume-section">
+          <h3>Skills</h3>
+          <div id="previewSkills" class="skill-list"></div>
+        </section>
+      </article>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
